@@ -1,4 +1,4 @@
-﻿import { useState, useRef, useEffect } from 'react';
+import { useState, useRef, useEffect } from 'react';
 import { usePathname } from 'next/navigation';
 import Link from 'next/link';
 import { m, AnimatePresence, useScroll, useTransform } from 'framer-motion';
@@ -24,6 +24,7 @@ function getPrimaryNav(caseStudies: CaseStudy[]): NavItem[] {
 // ── Secondary nav ────────────────────────────────────────
 const secondaryNav: NavItem[] = [
   { label: 'About', path: '/about' },
+  { label: 'Our Projects', path: '/our-projects' },
   { label: 'Resources', path: '/blog', submenu: [{ label: 'Blog', path: '/blog' }, { label: 'Insights', path: '/insights' }] },
   { label: 'Careers', path: '/careers', submenu: [{ label: 'Open Roles', path: '/careers' }] },
 ];
