@@ -267,6 +267,31 @@ export const solutions: Solution[] = [
       { phase: '03', title: 'Oversight', description: 'Implementation oversight, monthly health checks, and strategic roadmap adjustments.' },
     ],
   },
+  {
+    slug: 'saas-development',
+    title: 'SaaS Development',
+    shortTitle: 'SaaS Dev',
+    tagline: 'Scalable cloud software engineered for rapid growth and retention.',
+    description: 'We architect and build high-performance SaaS products from MVP to enterprise scale. Every platform is engineered with multi-tenant security, clean APIs, subscription billing, and conversion-focused onboarding designed to turn signups into recurring revenue.',
+    features: [
+      'Multi-Tenant Cloud Architecture',
+      'Full-Stack Product Engineering',
+      'Subscription & Billing Integration',
+      'Role-Based Auth & Security',
+      'API & Third-Party Integrations',
+      'Performance & Scalability Tuning',
+    ],
+    outcomes: [
+      'Faster MVP-to-market launch cycles',
+      '99.9%+ uptime with scalable infrastructure',
+      'Higher trial-to-paid user conversion',
+    ],
+    roadmap: [
+      { phase: '01', title: 'Product Architecture', description: 'Defining technical specs, database schemas, multi-tenant architecture, and UX flows.' },
+      { phase: '02', title: 'Core Build & Billing', description: 'Engineering frontend, backend APIs, authentication, and subscription billing pipelines.' },
+      { phase: '03', title: 'Launch & Scale', description: 'Load testing, security validation, production deployment, and ongoing feature scaling.' },
+    ],
+  },
 ];
 
 // ── Industries ────────────────────────────────────────────
@@ -314,7 +339,7 @@ export const industries: Industry[] = [
     tagline: 'Target high-budget spatial and residential design queries.',
     description: 'Showcase spatial vision to high-intent clients. We optimize image portfolios and coordinate keyword themes to capture developers and high-net-worth buyers doing visual research.',
     challenges: ['Standard SEO ignoring visual retrieval surfaces like Google Lens', 'Portfolio frameworks blocking organic search crawlers from indexation', 'Attracting hobbyist traffic instead of high-value commissioning clients'],
-    opportunities: ['Implement metadata tagging on portfolio image blocks', 'Structure case studies around construction types and spatial coordinates',       'Rank for high-intent geographical searches from institutional design buyers'],
+    opportunities: ['Implement metadata tagging on portfolio image blocks', 'Structure case studies around construction types and spatial coordinates', 'Rank for high-intent geographical searches from institutional design buyers'],
     roadmap: [
       { phase: '01', title: 'Asset Diagnostics', description: 'Portfolio indexing audits and search engine crawl budget optimization.' },
       { phase: '02', title: 'Image Tagging', description: 'Deploying high-speed AVIF imagery and programmatic image schema.' },
