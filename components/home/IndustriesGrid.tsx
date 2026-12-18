@@ -36,7 +36,7 @@ export default function IndustriesGrid() {
         </div>
         <RevealText delay={0.5}>
           <div className="mt-20">
-            <a href="/industries" className="font-lato text-sm font-medium text-signal sig-hover">Explore All 9 Sectors We Serve →</a>
+            <a href="/industries" className="font-lato text-sm font-medium text-signal sig-hover">Explore All {industries.length} Sectors We Serve →</a>
           </div>
         </RevealText>
       </div>

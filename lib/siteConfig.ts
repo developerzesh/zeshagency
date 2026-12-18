@@ -400,6 +400,29 @@ export const industries: Industry[] = [
     ],
     results: ['+180% organic transaction volume', '+45% mobile PageSpeed score', '-28% acquisition cost rates'],
   },
+  {
+    slug: 'research-development',
+    title: 'Research & Development (R&D)',
+    shortTitle: 'R&D',
+    tagline: 'Turn technical IP and lab breakthroughs into commercial pipeline.',
+    description: 'Bridge the gap between deep technical innovation and enterprise buyer demand. We position R&D labs, deep-tech innovators, and engineering teams to capture high-intent commercial partners, enterprise clients, and procurement leads across search and AI answer engines.',
+    challenges: [
+      'Complex technical IP and research failing to translate into buyer-ready positioning',
+      'Long enterprise evaluation cycles across technical teams and commercial procurement',
+      'Gaps in AI search recommendations (AEO) when buyers evaluate specialized R&D partners',
+    ],
+    opportunities: [
+      'Deploy structured technical authority hubs that turn domain expertise into inbound demand',
+      'Implement entity-linked schemas to earn citations inside ChatGPT, Claude, and Perplexity',
+      'Capture high-intent enterprise pilot, licensing, and technical capability search queries',
+    ],
+    roadmap: [
+      { phase: '01', title: 'Technical Positioning Audit', description: 'Mapping IP verticals, enterprise buyer intent, and AI citation gaps across technical search.' },
+      { phase: '02', title: 'Authority Architecture', description: 'Deploying schema-rich capability pages, technical briefs, and conversion-focused pilot funnels.' },
+      { phase: '03', title: 'Commercial Pipeline Scale', description: 'Building entity validation profiles and compounding inbound enterprise partner demand.' },
+    ],
+    results: ['+240% Qualified enterprise inquiries', '3.4x Faster pilot-to-contract velocity', '#1 for 28 niche capability terms'],
+  },
 ];
 
 // ── Case Studies (static fallback for non-migrated components) ──

@@ -1,4 +1,4 @@
-﻿import { useState, useRef, useEffect } from 'react';
+import { useState, useRef, useEffect } from 'react';
 import { usePathname } from 'next/navigation';
 import Link from 'next/link';
 import { m, AnimatePresence, useScroll, useTransform } from 'framer-motion';
@@ -486,7 +486,7 @@ export default function Navigation({ caseStudies }: { caseStudies: CaseStudy[] }
                             className="overflow-hidden will-change-transform"
                           >
                             <div className="grid grid-cols-2 gap-x-6 pl-1 pt-1 pb-4">
-                              {item.submenu!.slice(0, 6).map((sub) => (
+                              {item.submenu!.map((sub) => (
                                 <a
                                   key={sub.path + sub.label}
                                   href={sub.path}
